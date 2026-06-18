@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://signfile.app/sitemap.xml
