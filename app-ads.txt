@@ -1,3 +1,1 @@
-# Replace this placeholder before production with the exact snippet from AdMob.
-# Example format:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-4112623749902905, DIRECT, f08c47fec0942fa0
